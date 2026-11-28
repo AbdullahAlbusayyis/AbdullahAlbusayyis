@@ -1,16 +1,13 @@
-## Hi there 👋
+### Abdullah Albusayyis
 
-<!--
-**AbdullahAlbusayyis/AbdullahAlbusayyis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information Technology Student at **IMSIU** and Vice President of **CyberSecClub**, dedicated to Defensive Security and **Security Operations (SOC)**.
 
-Here are some ideas to get you started:
+I focus on understanding system vulnerabilities, network security, and defensive workflows to monitor, detect, and respond to threats effectively. Through practical labs, continuous learning, and student leadership, I actively build hands-on skills in blue teaming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Core Areas of Focus
+* Security Operations Center (SOC) Fundamentals & Alert Triage
+* Network Security & Traffic Analysis
+* Incident Handling & Defensive Tactics
+* Threat Detection & Log Analysis
+
+Always eager to connect with cybersecurity professionals and explore opportunities in SOC and Blue Team operations.
